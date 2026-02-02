@@ -1,0 +1,10 @@
+/* #carouselExampleIndicators {
+  position: relative;
+  z-index: 1;          
+}
+.carousel-item {
+  transform: none !important;
+} */
+#home_div{
+     margin-top: 100px;
+}

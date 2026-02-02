@@ -1,0 +1,17 @@
+#di{
+     /* background-color: blue; */
+     padding: 20px;
+     margin: 0px 80px;
+     
+}
+#con_div{
+     display: flex;
+     font-size: 18px;
+}
+i{
+     padding: 0px 30px;
+     font-size: larger;
+}
+#ic{
+     padding: 5px 30px;
+}
